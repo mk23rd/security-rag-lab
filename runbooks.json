@@ -1,0 +1,14 @@
+[
+  {
+    "id": "RB-01",
+    "text": "Failed authentication: inspect login history, verify the account owner and escalate repeated failures."
+  },
+  {
+    "id": "RB-02",
+    "text": "Patch compliance: verify inventory, assess pending updates and schedule approved maintenance."
+  },
+  {
+    "id": "RB-03",
+    "text": "Malware alert: preserve evidence and escalate to the incident response team."
+  }
+]
